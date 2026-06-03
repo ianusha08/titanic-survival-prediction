@@ -70,7 +70,9 @@ The project covers the complete machine learning workflow, including data prepro
 * Evaluated model performance.
 
 ---
-
+### **Results**
+- Model accuracy: ~81% (Logistic Regression)
+- Confusion matrix and key insights
 ### **Key Learnings**
 
 * Data Cleaning
